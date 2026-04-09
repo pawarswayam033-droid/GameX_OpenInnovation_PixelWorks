@@ -1,0 +1,2 @@
+# GameX_OpenInnovation_PixelWorks
+Isolated System
